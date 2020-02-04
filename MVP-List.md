@@ -8,8 +8,8 @@ FlashTube is a video-sharing platform (YouTube clone) that allows users to uploa
 * Users are able to upload videos while logged in.
 
 **Likes/dislikes for videos**
-* Users are able to like/dislike a video while logged in.
+* Users are able to like/dislike a video while logged in.  
 **Comments**
-* Users are able to comment on a video while logged in.
+* Users are able to comment on a video while logged in.  
 **Search**
 * Users are able to search for videos using the search bar.
