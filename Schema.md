@@ -2,6 +2,6 @@
 
 | Column Name | Data Type |   Details   |
 |-------------|:---------:|------------:|
-| _id_          |  left-aligned | $1600 |
+| > id          |  left-aligned | $1600 |
 | col 2 is |    centered   |   $12 |
 | col 3 is | right-aligned |    $1 |
