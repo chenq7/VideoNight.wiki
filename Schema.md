@@ -52,5 +52,5 @@
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
-* index on user_id, references users
-* index on video_id, references videos
+* index on `user_id`, references users
+* index on `video_id`, references videos
