@@ -1,0 +1,1 @@
+FlashTube is a video-sharing platform (YouTube clone) where users can upload and share videos where other users can view, like, comment, and subscribe on.
