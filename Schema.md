@@ -18,39 +18,39 @@
 
 | Column Name     | Data Type | Details                        |
 |:----------------|:----------|:-------------------------------|
-| id              | integer   | not null, primary key          |
-| title           | string    | not null, indexed              |
-| description     | text      | not null                       |
-| view_count      | integer   | not null                       |
-| author_id      | integer   | not null, foreign key, indexed |
-| created_at      | datetime  | not null                       |
-| updated_at      | datetime  | not null                       |
+| `id`            | integer   | not null, primary key          |
+| `title`         | string    | not null, indexed              |
+| `description`   | text      | not null                       |
+| `view_count`    | integer   | not null                       |
+| `author_id`     | integer   | not null, foreign key, indexed |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
 
-* index on title
-* author_id references users
+* index on `title`
+* `author_id` references users
 
 # Likes
 
 | Column Name     | Data Type | Details                        |
 |:----------------|:----------|:-------------------------------|
-| id              | integer   | not null, primary key          |
-| user_id         | integer   | not null, foreign key, indexed |
-| video_id        | integer   | not null, foreign key, indexed |
-| created_at      | datetime  | not null                       |
-| updated_at      | datetime  | not null                       |
+| `id`            | integer   | not null, primary key          |
+| `user_id`       | integer   | not null, foreign key, indexed |
+| `video_id`      | integer   | not null, foreign key, indexed |
+| `created_at `   | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
 
-* index on user_id, references users
-* index on video_id, references videos
+* index on `user_id`, references users
+* index on `video_id`, references videos
 
 # Comments
 
 | Column Name     | Data Type | Details                        |
 |:----------------|:----------|:-------------------------------|
-| id              | integer   | not null, primary key          |
-| user_id         | integer   | not null, foreign key, indexed |
-| video_id        | integer   | not null, foreign key, indexed |
-| created_at      | datetime  | not null                       |
-| updated_at      | datetime  | not null                       |
+| `id`            | integer   | not null, primary key          |
+| `user_id`       | integer   | not null, foreign key, indexed |
+| `video_id`      | integer   | not null, foreign key, indexed |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
 
 * index on user_id, references users
 * index on video_id, references videos
