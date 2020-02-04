@@ -1,7 +1,5 @@
 # Users
 
-| Column Name | Data Type |   Details   |
-|-------------|:---------:|------------:|
-| > id          |  left-aligned | $1600 |
-| col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
+| Column Name | Data Type |        Details        |
+|-------------|:---------:|----------------------:|
+| id          | integer   | not null, primary key |
