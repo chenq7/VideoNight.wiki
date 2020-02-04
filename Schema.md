@@ -3,12 +3,16 @@
 | Column Name     | Data Type | Details                        |
 |:----------------|:----------|:-------------------------------|
 | id              | integer   | not null, primary key          |
-| username        | string    | not null, unqiue, indexed      |
-| email           | string    | not null, unqiue, indexed      |
+| username        | string    | not null, unique, indexed      |
+| email           | string    | not null, unique, indexed      |
 | password_digest | string    | not null                       |
-| session_token   | string    | not null, unqiue, indexed      |
+| session_token   | string    | not null, unique, indexed      |
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
+
+index on username, unique: true
+index on email, unique: true
+index on session_token, unique: true
 
 # Videos
 
@@ -18,9 +22,12 @@
 | title           | string    | not null, indexed              |
 | description     | text      | not null                       |
 | view_count      | integer   | not null                       |
-| creator_id      | integer   | not null, foreign key, indexed |
+| author_id      | integer   | not null, foreign key, indexed |
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
+
+index on title
+author_id references users
 
 # Likes
 
@@ -32,6 +39,9 @@
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
+index on user_id, references users
+index on video_id, references videos
+
 # Comments
 
 | Column Name     | Data Type | Details                        |
@@ -41,3 +51,6 @@
 | video_id        | integer   | not null, foreign key, indexed |
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
+
+index on user_id, references users
+index on video_id, references videos
