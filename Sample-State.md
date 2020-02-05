@@ -1,6 +1,6 @@
 {   
    entities: {  
-   . users: {},  
+    users: {},  
     videos: {},  
     comments: {}  
   },  
