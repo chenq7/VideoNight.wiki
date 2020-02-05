@@ -27,8 +27,7 @@
 | `updated_at`    | datetime  | not null                       |
 
 * index on `title`
-* index on `author_id`
-* `author_id references users`
+* index on `author_id`, references `users`
 
 # Likes
 
@@ -36,12 +35,14 @@
 |:----------------|:----------|:-------------------------------|
 | `id`            | integer   | not null, primary key          |
 | `user_id`       | integer   | not null, foreign key, indexed |
-| `video_id`      | integer   | not null, foreign key, indexed |
+| `likeable_id`   | integer   | not null, foreign key, indexed |
+| `likeable_type` | integer   | not null                       |
+| `is_liked`      | boolean   | not null                       |
 | `created_at `   | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
-* index on `user_id, references users`
-* index on `video_id, references videos`
+* index on `user_id`, references `users`
+* index on `likeable_id`, references `videos` or `comments` based on `likeable_type`
 
 # Comments
 
@@ -54,5 +55,5 @@
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
-* index on `user_id, references users`
-* index on `video_id, references videos`
+* index on `user_id`, references `users`
+* index on `video_id`, references `videos`
