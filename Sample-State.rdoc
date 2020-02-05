@@ -29,8 +29,7 @@
         title: "best prank ever!",
         description: "check out how this stranger reacts to my prank!",
         view_count: 999999,
-        url: "https://bestpranks/qwdqwd1212e12e",
-        uploader_id: 1,
+        user_id: 1,
         like_counts: {
           likes: 53756,
           dislikes: 91241
@@ -41,11 +40,9 @@
         title: "How to become smart",
         description: "Here are top 5 tips to become smarter",
         view_count: 173922,
-        url: "https://smartpeopleonly/qwdoij30e92dsd",
-        uploader_id: 2,
+        user_id: 2,
         like_counts: {
           likes: 32012,
-          dislikes: 3411
         }
       }
     },
