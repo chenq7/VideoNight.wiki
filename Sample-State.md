@@ -1,8 +1,8 @@
 {   
     entities: {  
         users: {},  
-    videos: {},  
-    comments: {}  
+        videos: {},  
+        comments: {}  
   },  
   ui: {},  
   errors: {},  
