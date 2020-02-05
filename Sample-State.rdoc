@@ -5,19 +5,19 @@
         id: 1,
         username: "ilikecakes",
         email: "ilikecakes@appacademy.io",
-        uploaded_videos: [1,7,12]
+        uploads: [1,7,12]
       },
       2: {
         id: 2,
         username: "johnny133",
         email: "johnny133@gmail.com",
-        uploaded_videos: [2]
+        uploads: [2]
       },
-      5: {
-        id: 5,
+      3: {
+        id: 3,
         username: "Jacky",
         email: "jacky100@hotmail.com",
-        uploaded_videos: []
+        uploads: []
       }
     },
     videos: {
@@ -49,24 +49,20 @@
     comments: {
       1: {
         id: 1,
-        user_id: 1,
-        video_id: 10,
-        parent_comment_id: null,
-        body: "too cute!",
+        user_id: 3,
+        video_id: 1,
+        body: "What an awful prank bro",
         like_counts: {
-          likes: 200,
-          dislikes: 10
+          likes: 177
         }
       },
       2: {
         id: 2,
-        user_id: 2,
-        video_id: 11,
-        parent_comment_id: null,
-        body: "this is a bad video!",
+        user_id: 1,
+        video_id: 1,
+        body: "no u",
         like_counts: {
-          likes: 10,
-          dislikes: 1
+          likes: 11
         }
       },
     }
@@ -76,10 +72,10 @@
   },
   errors: {
     login: ["Password must have more than 6 characters!"],
-    videoForm: ["Title cannot be blank!"],
-    commentForm: ["Body cannot be blank!"]
+    videoForm: ["Title can't be blank!"],
+    commentForm: ["Body can't be blank!"]
   },
   session: {
-    current_user_id: 1
+    current_user_id: 2
   }
 }
