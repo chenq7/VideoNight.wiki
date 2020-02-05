@@ -10,9 +10,9 @@
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
-* index on `username`, unique: true
-* index on `email`, unique: true
-* index on `session_token`, unique: true
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
 # Videos
 
@@ -27,7 +27,8 @@
 | `updated_at`    | datetime  | not null                       |
 
 * index on `title`
-* `author_id` references users
+* index on `author_id`
+* `author_id references users`
 
 # Likes
 
@@ -39,8 +40,8 @@
 | `created_at `   | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
-* index on `user_id`, references users
-* index on `video_id`, references videos
+* index on `user_id, references users`
+* index on `video_id, references videos`
 
 # Comments
 
@@ -53,5 +54,5 @@
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
-* index on `user_id`, references users
-* index on `video_id`, references videos
+* index on `user_id, references users`
+* index on `video_id, references videos`
