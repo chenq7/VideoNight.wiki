@@ -32,7 +32,6 @@
         user_id: 1,
         like_counts: {
           likes: 53756,
-          dislikes: 91241
         }
       },
       2: {
