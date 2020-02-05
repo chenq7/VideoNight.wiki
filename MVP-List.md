@@ -1,4 +1,4 @@
-FlashTube is a video-sharing platform (YouTube clone) that allows users to upload and share videos that other users can view, like, and comment on.
+VideoNight is a video-sharing platform (YouTube clone) that allows users to upload and share videos that other users can view, like, and comment on.
 
 # Features:
 **User Authorization - Signup, Login, Logout**
