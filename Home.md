@@ -4,4 +4,4 @@ Welcome to the VideoNight wiki!
 
 [Schema](https://github.com/chenq7/VideoNight/wiki/Schema)
 
-[Sample State] (https://github.com/chenq7/VideoNight/wiki/Sample-State)
+[Sample State](https://github.com/chenq7/VideoNight/wiki/Sample-State)
