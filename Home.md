@@ -1,5 +1,5 @@
-Welcome to the FlashTube wiki!
+Welcome to the VideoNight wiki!
 
-[MVP list](https://github.com/chenq7/FlashTube/wiki/MVP-List)
+[MVP list](https://github.com/chenq7/VideoNight/wiki/MVP-List)
 
-[Schema](https://github.com/chenq7/FlashTube/wiki/Schema)
+[Schema](https://github.com/chenq7/VideoNight/wiki/Schema)
