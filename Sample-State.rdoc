@@ -32,6 +32,7 @@
         authorId: 1,
         likeCounts: {
           likes: 53756,
+          dislikes: 92130
         }
       },
       2: {
@@ -42,6 +43,7 @@
         authorId: 2,
         likeCounts: {
           likes: 32012,
+          dislikes: 5311
         }
       }
     },
@@ -53,6 +55,7 @@
         body: "What an awful prank bro",
         likeCounts: {
           likes: 177
+          dislikes: 10
         }
       },
       2: {
@@ -62,6 +65,7 @@
         body: "no u",
         likeCounts: {
           likes: 11
+          dislikes: 92
         }
       },
     }
