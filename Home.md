@@ -6,6 +6,6 @@ Welcome to the VideoNight wiki!
 
 [Sample State](https://github.com/chenq7/VideoNight/wiki/Sample-State)
 
-[Frontend](https://github.com/chenq7/VideoNight/wiki/Frontend)
+[Frontend](https://github.com/chenq7/VideoNight/wiki/Backend-Routes)
 
-[Backend](https://github.com/chenq7/VideoNight/wiki/Backend)
+[Backend](https://github.com/chenq7/VideoNight/wiki/Backend-Routes)
