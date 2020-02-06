@@ -8,7 +8,7 @@ share videos that other users can view, like, and comment on.
 ### 2. User Authorization and guest/demo login
     * Users are able to signup, login, or logout
     * Users can use a demo login to try the site
-    * Certain features are restricted until logged in (uploading and liking videos/comments)
+    * Certain features are restricted until logged in (uploading and liking videos)
 
 ### 3. Videos
     * Logged in users can upload videos  
