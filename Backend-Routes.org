@@ -3,3 +3,27 @@
 ** *HTML* 
 
     * =GET /= =StaticPagesController#root=
+
+** *API Endpoints*
+
+*** =users=
+    * =GET /api/users= - returns the user profile of displayed channels and for the User Search feature
+    * =GET /api/users/:userId= - user profile of the specified user
+    * =POST /api/users= - sign up 
+
+*** =session=
+    * =POST /api/session= - log in
+    * =DELETE /api/session= - log out
+
+*** =videos=
+    * =GET /api/videos= - return relevant videos (filtered by =data/params= )
+    * =GET /api/videos/:videoId= - returns a video
+    * =POST /api/videos= - creates a video
+    * =PATCH /api/videos/:videoId= - edits a video
+    * =DELETE /api/videos/:videoId= - deletes a video
+
+*** =likes=
+    * =POST /api/videos/:videoId/likes= - like/dislike a video
+    * =DELETE /api/videos/:videoId/likes= - unlike a video
+    * =POST /api/videos/:videoId/comments/:commentId/likes= - like/dislike a comment
+    * =DELETE /api/videos/:videoId/comments/:commentId/likes= - unlike a comment
