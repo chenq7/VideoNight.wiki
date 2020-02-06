@@ -5,3 +5,7 @@ Welcome to the VideoNight wiki!
 [Schema](https://github.com/chenq7/VideoNight/wiki/Schema)
 
 [Sample State](https://github.com/chenq7/VideoNight/wiki/Sample-State)
+
+[Frontend](https://github.com/chenq7/VideoNight/wiki/Frontend)
+
+[Backend](https://github.com/chenq7/VideoNight/wiki/Backend)
