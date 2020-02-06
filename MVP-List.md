@@ -1,17 +1,36 @@
-VideoNight is a video-sharing platform (YouTube clone) that allows users to upload and share videos that other users can view, like, and comment on.
+# MVP List
 
-# Features:
-**User Authorization - Signup, Login, Logout**
-* Users are able to signup, login, or logout of an account.
+VideoNight is a video-sharing platform (YouTube clone) that allows users to upload and     
+share videos that other users can view, like, and comment on.
 
-**Video upload and playback**
-* Users are able to upload videos while logged in.
+### 1. Hosting on Heroku
 
-**Likes/dislikes for videos**
-* Users are able to like/dislike a video while logged in.  
+### 2. User Authorization and guest/demo login
+    * Users are able to signup, login, or logout
+    * Users can use a demo login to try the site
+    * Certain features are restricted until logged in (uploading and liking videos/comments)
 
-**Comments**
-* Users are able to comment on a video while logged in.  
+### 3. Videos
+    * Logged in users can upload videos  
+    * Users can view a list of videos 
+    * Logged in users can edit/remove their own videos
 
-**Search**
-* Users are able to search for videos using the search bar.
+### 3. Comments
+    * Logged in users can comment on videos
+    * Users can view a list of comments for a video 
+    * Logged in users can edit/remove their own comments
+
+### 4. Likes
+    * Logged in users can like/dislike videos and comments
+    * The like count is displayed for each video
+
+### 5. Search Videos
+    * Users can search for videos using a search bar to see relevant videos
+
+### 6. User Profile
+    * Users have their own profile page to see uploaded videos
+
+### 7. Production README
+
+### 8. Themes (Bonus)
+    * Users have the option to turn on dark theme
