@@ -23,8 +23,6 @@
     * =DELETE /api/videos/:videoId= - deletes a video
 
 *** =comments=
-    * =GET /api/videos/:videoId/comments= - return comments of a video
-    * =GET /api/videos/:videoId/comments/:commentId= - returns a comment
     * =POST /api/videos/:videoId/comments/= - creates a comment on a video
     * =PATCH /api/videos/:videoId/comments/:commentId= - edits a comment on a video
     * =DELETE /api/videos/:videoId/comments/:commentId= - deletes a comment on a video
