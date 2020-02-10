@@ -6,23 +6,23 @@
         username: "ilikecakes",
         email: "ilikecakes@appacademy.io",
         uploadIds: [1,7,12],
-        likeIds: [1,2]
+        likeIds: [1,2],
         comments: [2]
       },
       2: {
         id: 2,
         username: "johnny133",
         email: "johnny133@gmail.com",
-        uploadIds: [2]
-        likeIds: []
+        uploadIds: [2],
+        likeIds: [2],
         comments: [2]
       },
       3: {
         id: 3,
         username: "Jacky",
         email: "jacky100@hotmail.com",
-        uploadIds: []
-        likeIds: [1,2]
+        uploadIds: [],
+        likeIds: [1,2],
         comments: [1]
       }
     },
