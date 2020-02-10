@@ -20,7 +20,7 @@
 |:----------------|:----------|:-------------------------------|
 | `id`            | integer   | not null, primary key          |
 | `title`         | string    | not null, indexed              |
-| `description`   | text      | not null                       |
+| `description`   | text      |                      |
 | `view_count`    | integer   | not null                       |
 | `author_id`     | integer   | not null, foreign key, indexed |
 | `created_at`    | datetime  | not null                       |
