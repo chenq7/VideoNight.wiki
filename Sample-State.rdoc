@@ -5,21 +5,21 @@
         id: 1,
         username: "ilikecakes",
         email: "ilikecakes@appacademy.io",
-        uploads: [1,7,12],
+        uploadIds: [1,7,12],
         comments: [2]
       },
       2: {
         id: 2,
         username: "johnny133",
         email: "johnny133@gmail.com",
-        uploads: [2]
+        uploadIds: [2]
         comments: []
       },
       3: {
         id: 3,
         username: "Jacky",
         email: "jacky100@hotmail.com",
-        uploads: []
+        uploadIds: []
         comments: [1]
       }
     },
