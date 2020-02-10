@@ -9,14 +9,12 @@ The frontend components are organized as follows:
 
 The following routes (inside App) will render components between NavBar and Footer:
     * =/=
-        * =Videos=
+        * =VideoIndex=
+            * =VideoIndexItem=
     * =/login=
         * =SessionForm=
     * =/signup=
         * =SessionForm=
-    * =/videos=
-        * =VideoIndex=
-            * =VideoIndexItem=
     * =/users/:userId=
         * =ProfileComponent=
         * =VideoIndex=
@@ -25,12 +23,8 @@ The following routes (inside App) will render components between NavBar and Foot
         * =VideoForm=
     * =/videos/:videoId=
         * =VideoShow=
-    * =/videos/:videoId/edit=
-        * =VideoForm=
-    * =/videos/:videoId/comments=
         * =CommentIndex=
             * =CommentIndexItem=
-    * =/videos/:videoId/comments/new=
-        * =CommentForm=
-    * =/videos/:videoId/comments/:commentId/edit=
-        * =CommentForm=
+
+    * =/videos/:videoId/edit=
+        * =VideoForm=
