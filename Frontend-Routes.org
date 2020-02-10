@@ -21,10 +21,9 @@ The following routes (inside App) will render components between NavBar and Foot
             * =VideoIndexItem=
     * =/videos/new=
         * =VideoForm=
+    * =/videos/:videoId/edit=
+        * =VideoForm=
     * =/videos/:videoId=
         * =VideoShow=
         * =CommentIndex=
             * =CommentIndexItem=
-
-    * =/videos/:videoId/edit=
-        * =VideoForm=
