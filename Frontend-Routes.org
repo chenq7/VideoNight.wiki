@@ -15,7 +15,7 @@ The following routes (inside App) will render components between NavBar and Foot
         * =SessionForm=
     * =/signup=
         * =SessionForm=
-    * =/users/:userId=
+    * =/user/:userId=
         * =ProfileComponent=
         * =VideoIndex=
             * =VideoIndexItem=
