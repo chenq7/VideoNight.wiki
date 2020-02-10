@@ -57,7 +57,7 @@
         videoId: 1,
         body: "What an awful prank bro",
         likeCounts: {
-          likes: 177
+          likes: 177,
           dislikes: 10
         }
       },
@@ -67,7 +67,7 @@
         videoId: 1,
         body: "no u",
         likeCounts: {
-          likes: 11
+          likes: 11,
           dislikes: 92
         }
       },
