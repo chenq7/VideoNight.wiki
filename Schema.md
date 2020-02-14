@@ -35,14 +35,13 @@
 |:----------------|:----------|:-------------------------------|
 | `id`            | integer   | not null, primary key          |
 | `user_id`       | integer   | not null, foreign key, indexed |
-| `likeable_id`   | integer   | not null, foreign key, indexed |
-| `likeable_type` | integer   | not null                       |
+| `likeable`      | references| not null, foreign key, indexed |
 | `is_liked`      | boolean   | not null                       |
 | `created_at `   | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
 * index on `user_id`, references `users`
-* index on `likeable_id`, references `videos` or `comments` based on `likeable_type`
+* index on `likeable`, references `videos` or `comments` based on `likeable_type`
 
 # Comments
 
