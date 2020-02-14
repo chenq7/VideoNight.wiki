@@ -41,7 +41,7 @@
 | `updated_at`    | datetime  | not null                       |
 
 * index on `user_id`, references `users`
-* index on `likeable`, references `videos` or `comments` based on `likeable_type`
+* index on `likeable`, references `videos` or `comments` based on likeable type
 
 # Comments
 
