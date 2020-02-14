@@ -35,7 +35,7 @@
 |:----------------|:----------|:-------------------------------|
 | `id`            | integer   | not null, primary key          |
 | `user_id`       | integer   | not null, foreign key, indexed |
-| `likeable`      | references| not null, foreign key, indexed, polymorhpic: true |
+| `likeable`      | references| not null, foreign key, indexed, polymorphic: true |
 | `is_liked`      | boolean   | not null                       |
 | `created_at `   | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
