@@ -9,3 +9,5 @@ Welcome to the VideoNight wiki!
 [Frontend](https://github.com/chenq7/VideoNight/wiki/Frontend-Routes)
 
 [Backend](https://github.com/chenq7/VideoNight/wiki/Backend-Routes)
+
+[Resources](https://github.com/chenq7/VideoNight/wiki/Resources-used)
