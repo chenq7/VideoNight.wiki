@@ -2,7 +2,6 @@ icons used:
   signin icon: http://2yamaha.com/music/User+Login+Icon.html
   site used to make logo: https://www.brandcrowd.com/maker/tag/word
   error icon from: https://www.iconfinder.com/icons
-
   hamburger icon: https://www.iconfinder.com/icons/4600816/burger_hamburger_menu_icon
   search icon: https://newharvest.ca/wordpress/wp-content/uploads/2012/12/icon_grey_seo.png
   add video icon: https://www.vectorstock.com/
@@ -15,7 +14,6 @@ icons used:
   x icon: https://www.iconfinder.com/icons/1464321/cross_delete_hide_remove_x_icon
   thumbnail icon: https://www.iconfinder.com/search/?q=thumbnail
   
-
 videos used:
     Hummingbird Video: https://www.youtube.com/watch?v=F6nZT2Rx0tE
     Nature Video: https://www.youtube.com/watch?v=QcOXgJNcZz0
