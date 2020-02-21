@@ -4,7 +4,7 @@ icons used:
   error icon from: https://www.iconfinder.com/icons
 
   hamburger icon: https://www.iconfinder.com/icons/4600816/burger_hamburger_menu_icon
-  search icon: https://newharvest.ca/wordpress/wp-content/uploads/2012/12/icon_grey_seo.png
+  search icon: https://newharvest.ca/wordpress/
   add video icon: https://www.vectorstock.com/
   youtube home icon: https://www.onlinewebfonts.com/icon/176826
   youtube trending icon: https://iconscout.com/icon/trending-1666360
