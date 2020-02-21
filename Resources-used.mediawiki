@@ -2,6 +2,7 @@ icons used:
   signin icon: http://2yamaha.com/music/User+Login+Icon.html
   site used to make logo: https://www.brandcrowd.com/maker/tag/word
   error icon from: https://www.iconfinder.com/icons
+
   hamburger icon: https://www.iconfinder.com/icons/4600816/burger_hamburger_menu_icon
   search icon: https://newharvest.ca/wordpress/wp-content/uploads/2012/12/icon_grey_seo.png
   add video icon: https://www.vectorstock.com/
