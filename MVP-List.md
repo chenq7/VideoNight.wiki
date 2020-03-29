@@ -30,7 +30,7 @@ share videos that other users can view, like, and comment on.
 ### 7. User Profile 1.5 days
     * Users have their own profile page to see uploaded videos
 
-### 7. Production README
+### 8. Production README
 
-### 8. Themes (Bonus)
+### 9. Themes (Bonus)
     * Users have the option to turn on dark theme
