@@ -15,19 +15,19 @@ share videos that other users can view, like, and comment on.
     * Users can view a list of videos 
     * Logged in users can edit/remove their own videos
 
-### 3. Comments - 1.5 days
+### 4. Comments - 1.5 days
     * Logged in users can comment on videos
     * Users can view a list of comments for a video 
     * Logged in users can edit/remove their own comments
 
-### 4. Likes - 1.5 days
+### 5. Likes - 1.5 days
     * Logged in users can like/dislike videos and comments
     * The like count is displayed for each video
 
-### 5. Search Videos - 1.5 days
+### 6. Search Videos - 1.5 days
     * Users can search for videos using a search bar to see relevant videos
 
-### 6. User Profile 1.5 days
+### 7. User Profile 1.5 days
     * Users have their own profile page to see uploaded videos
 
 ### 7. Production README
