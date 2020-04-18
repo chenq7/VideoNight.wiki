@@ -33,4 +33,7 @@ share videos that other users can view, like, and comment on.
 ### 8. Production README
 
 ### 9. Themes (Bonus)
+    * Implement Youtube's video player UI
+    * Allow users to upload their own profile picture
+    * Allow users to subscribe to other channels
     * Users have the option to turn on dark theme
